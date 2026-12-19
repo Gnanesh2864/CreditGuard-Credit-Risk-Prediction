@@ -1,0 +1,821 @@
+{
+  "selected_model_name": "Random Forest",
+  "logistic_regression": [
+    {
+      "feature": "severe_delay_count",
+      "label": "Months with Severe Delay (>=2 mo)",
+      "importance": 1.094476,
+      "signed_value": 1.094476,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "max_delinquency",
+      "label": "Worst Delay Status (6m)",
+      "importance": 0.415509,
+      "signed_value": 0.415509,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "num_delayed_months",
+      "label": "Months with Any Delay (>=1 mo)",
+      "importance": 0.347722,
+      "signed_value": -0.347722,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_0",
+      "label": "Repayment Status \u2014 Sep (Latest)",
+      "importance": 0.318268,
+      "signed_value": 0.318268,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "limit_bal",
+      "label": "Credit Limit (NT$)",
+      "importance": 0.220231,
+      "signed_value": -0.220231,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_6",
+      "label": "Repayment Status \u2014 Apr",
+      "importance": 0.198859,
+      "signed_value": -0.198859,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_3",
+      "label": "Repayment Status \u2014 Jul",
+      "importance": 0.17896,
+      "signed_value": -0.17896,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_4",
+      "label": "Repayment Status \u2014 Jun",
+      "importance": 0.167234,
+      "signed_value": -0.167234,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_amt3",
+      "label": "Bill Statement \u2014 Jul (NT$)",
+      "importance": 0.162575,
+      "signed_value": 0.162575,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_amt1",
+      "label": "Previous Payment \u2014 Sep (NT$)",
+      "importance": 0.160913,
+      "signed_value": -0.160913,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "utilization_mean",
+      "label": "6-Month Avg Credit Utilization",
+      "importance": 0.151944,
+      "signed_value": 0.151944,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "payment_ratio_latest",
+      "label": "Latest Payment-to-Bill Ratio",
+      "importance": 0.101664,
+      "signed_value": 0.101664,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_2",
+      "label": "Repayment Status \u2014 Aug",
+      "importance": 0.101635,
+      "signed_value": -0.101635,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_5",
+      "label": "Repayment Status \u2014 May",
+      "importance": 0.1013,
+      "signed_value": -0.1013,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_amt2",
+      "label": "Previous Payment \u2014 Aug (NT$)",
+      "importance": 0.094823,
+      "signed_value": -0.094823,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_amt4",
+      "label": "Bill Statement \u2014 Jun (NT$)",
+      "importance": 0.089594,
+      "signed_value": 0.089594,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_amt5",
+      "label": "Bill Statement \u2014 May (NT$)",
+      "importance": 0.085233,
+      "signed_value": -0.085233,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_amt6",
+      "label": "Bill Statement \u2014 Apr (NT$)",
+      "importance": 0.079742,
+      "signed_value": -0.079742,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "payment_ratio_mean",
+      "label": "6-Month Avg Payment-to-Bill Ratio",
+      "importance": 0.076942,
+      "signed_value": -0.076942,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_amt1",
+      "label": "Bill Statement \u2014 Sep (NT$)",
+      "importance": 0.065599,
+      "signed_value": -0.065599,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "total_paid_6m",
+      "label": "Total 6-Month Paid Amount",
+      "importance": 0.060447,
+      "signed_value": -0.060447,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "utilization_max",
+      "label": "6-Month Peak Credit Utilization",
+      "importance": 0.051864,
+      "signed_value": -0.051864,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_amt2",
+      "label": "Bill Statement \u2014 Aug (NT$)",
+      "importance": 0.039425,
+      "signed_value": 0.039425,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "utilization_latest",
+      "label": "Latest Credit Utilization Ratio",
+      "importance": 0.025352,
+      "signed_value": -0.025352,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "net_balance_change",
+      "label": "Net Balance Change (Billed - Paid)",
+      "importance": 0.023944,
+      "signed_value": 0.023944,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_amt3",
+      "label": "Previous Payment \u2014 Jul (NT$)",
+      "importance": 0.023758,
+      "signed_value": 0.023758,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_amt6",
+      "label": "Previous Payment \u2014 Apr (NT$)",
+      "importance": 0.018841,
+      "signed_value": 0.018841,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "total_bill_6m",
+      "label": "Total 6-Month Billed Amount",
+      "importance": 0.013188,
+      "signed_value": 0.013188,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_amt4",
+      "label": "Previous Payment \u2014 Jun (NT$)",
+      "importance": 0.006162,
+      "signed_value": 0.006162,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "pay_amt5",
+      "label": "Previous Payment \u2014 May (NT$)",
+      "importance": 0.004719,
+      "signed_value": 0.004719,
+      "metric": "Standardized Coefficient"
+    },
+    {
+      "feature": "bill_trend_6m",
+      "label": "6-Month Bill Change (Sep - Apr)",
+      "importance": 0.001568,
+      "signed_value": -0.001568,
+      "metric": "Standardized Coefficient"
+    }
+  ],
+  "random_forest": [
+    {
+      "feature": "pay_0",
+      "label": "Repayment Status \u2014 Sep (Latest)",
+      "importance": 0.136503,
+      "signed_value": 0.136503,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "max_delinquency",
+      "label": "Worst Delay Status (6m)",
+      "importance": 0.129838,
+      "signed_value": 0.129838,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "severe_delay_count",
+      "label": "Months with Severe Delay (>=2 mo)",
+      "importance": 0.116584,
+      "signed_value": 0.116584,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "num_delayed_months",
+      "label": "Months with Any Delay (>=1 mo)",
+      "importance": 0.102792,
+      "signed_value": 0.102792,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_2",
+      "label": "Repayment Status \u2014 Aug",
+      "importance": 0.052415,
+      "signed_value": 0.052415,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_3",
+      "label": "Repayment Status \u2014 Jul",
+      "importance": 0.036355,
+      "signed_value": 0.036355,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_4",
+      "label": "Repayment Status \u2014 Jun",
+      "importance": 0.029678,
+      "signed_value": 0.029678,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "total_paid_6m",
+      "label": "Total 6-Month Paid Amount",
+      "importance": 0.02724,
+      "signed_value": 0.02724,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "utilization_latest",
+      "label": "Latest Credit Utilization Ratio",
+      "importance": 0.025217,
+      "signed_value": 0.025217,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "utilization_max",
+      "label": "6-Month Peak Credit Utilization",
+      "importance": 0.024803,
+      "signed_value": 0.024803,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "limit_bal",
+      "label": "Credit Limit (NT$)",
+      "importance": 0.023235,
+      "signed_value": 0.023235,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "total_bill_6m",
+      "label": "Total 6-Month Billed Amount",
+      "importance": 0.021565,
+      "signed_value": 0.021565,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "payment_ratio_mean",
+      "label": "6-Month Avg Payment-to-Bill Ratio",
+      "importance": 0.020733,
+      "signed_value": 0.020733,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "utilization_mean",
+      "label": "6-Month Avg Credit Utilization",
+      "importance": 0.020545,
+      "signed_value": 0.020545,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt1",
+      "label": "Bill Statement \u2014 Sep (NT$)",
+      "importance": 0.019168,
+      "signed_value": 0.019168,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt1",
+      "label": "Previous Payment \u2014 Sep (NT$)",
+      "importance": 0.017924,
+      "signed_value": 0.017924,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_6",
+      "label": "Repayment Status \u2014 Apr",
+      "importance": 0.017769,
+      "signed_value": 0.017769,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_5",
+      "label": "Repayment Status \u2014 May",
+      "importance": 0.017592,
+      "signed_value": 0.017592,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt2",
+      "label": "Previous Payment \u2014 Aug (NT$)",
+      "importance": 0.015561,
+      "signed_value": 0.015561,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt3",
+      "label": "Previous Payment \u2014 Jul (NT$)",
+      "importance": 0.014937,
+      "signed_value": 0.014937,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt2",
+      "label": "Bill Statement \u2014 Aug (NT$)",
+      "importance": 0.014005,
+      "signed_value": 0.014005,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "payment_ratio_latest",
+      "label": "Latest Payment-to-Bill Ratio",
+      "importance": 0.014,
+      "signed_value": 0.014,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_trend_6m",
+      "label": "6-Month Bill Change (Sep - Apr)",
+      "importance": 0.013542,
+      "signed_value": 0.013542,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "net_balance_change",
+      "label": "Net Balance Change (Billed - Paid)",
+      "importance": 0.012245,
+      "signed_value": 0.012245,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt6",
+      "label": "Previous Payment \u2014 Apr (NT$)",
+      "importance": 0.011747,
+      "signed_value": 0.011747,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt4",
+      "label": "Previous Payment \u2014 Jun (NT$)",
+      "importance": 0.011554,
+      "signed_value": 0.011554,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt3",
+      "label": "Bill Statement \u2014 Jul (NT$)",
+      "importance": 0.011269,
+      "signed_value": 0.011269,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt5",
+      "label": "Bill Statement \u2014 May (NT$)",
+      "importance": 0.011116,
+      "signed_value": 0.011116,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt4",
+      "label": "Bill Statement \u2014 Jun (NT$)",
+      "importance": 0.01099,
+      "signed_value": 0.01099,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt5",
+      "label": "Previous Payment \u2014 May (NT$)",
+      "importance": 0.009552,
+      "signed_value": 0.009552,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt6",
+      "label": "Bill Statement \u2014 Apr (NT$)",
+      "importance": 0.009527,
+      "signed_value": 0.009527,
+      "metric": "Gini Importance"
+    }
+  ],
+  "selected_model_importance": [
+    {
+      "feature": "pay_0",
+      "label": "Repayment Status \u2014 Sep (Latest)",
+      "importance": 0.136503,
+      "signed_value": 0.136503,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "max_delinquency",
+      "label": "Worst Delay Status (6m)",
+      "importance": 0.129838,
+      "signed_value": 0.129838,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "severe_delay_count",
+      "label": "Months with Severe Delay (>=2 mo)",
+      "importance": 0.116584,
+      "signed_value": 0.116584,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "num_delayed_months",
+      "label": "Months with Any Delay (>=1 mo)",
+      "importance": 0.102792,
+      "signed_value": 0.102792,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_2",
+      "label": "Repayment Status \u2014 Aug",
+      "importance": 0.052415,
+      "signed_value": 0.052415,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_3",
+      "label": "Repayment Status \u2014 Jul",
+      "importance": 0.036355,
+      "signed_value": 0.036355,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_4",
+      "label": "Repayment Status \u2014 Jun",
+      "importance": 0.029678,
+      "signed_value": 0.029678,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "total_paid_6m",
+      "label": "Total 6-Month Paid Amount",
+      "importance": 0.02724,
+      "signed_value": 0.02724,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "utilization_latest",
+      "label": "Latest Credit Utilization Ratio",
+      "importance": 0.025217,
+      "signed_value": 0.025217,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "utilization_max",
+      "label": "6-Month Peak Credit Utilization",
+      "importance": 0.024803,
+      "signed_value": 0.024803,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "limit_bal",
+      "label": "Credit Limit (NT$)",
+      "importance": 0.023235,
+      "signed_value": 0.023235,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "total_bill_6m",
+      "label": "Total 6-Month Billed Amount",
+      "importance": 0.021565,
+      "signed_value": 0.021565,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "payment_ratio_mean",
+      "label": "6-Month Avg Payment-to-Bill Ratio",
+      "importance": 0.020733,
+      "signed_value": 0.020733,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "utilization_mean",
+      "label": "6-Month Avg Credit Utilization",
+      "importance": 0.020545,
+      "signed_value": 0.020545,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt1",
+      "label": "Bill Statement \u2014 Sep (NT$)",
+      "importance": 0.019168,
+      "signed_value": 0.019168,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt1",
+      "label": "Previous Payment \u2014 Sep (NT$)",
+      "importance": 0.017924,
+      "signed_value": 0.017924,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_6",
+      "label": "Repayment Status \u2014 Apr",
+      "importance": 0.017769,
+      "signed_value": 0.017769,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_5",
+      "label": "Repayment Status \u2014 May",
+      "importance": 0.017592,
+      "signed_value": 0.017592,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt2",
+      "label": "Previous Payment \u2014 Aug (NT$)",
+      "importance": 0.015561,
+      "signed_value": 0.015561,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt3",
+      "label": "Previous Payment \u2014 Jul (NT$)",
+      "importance": 0.014937,
+      "signed_value": 0.014937,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt2",
+      "label": "Bill Statement \u2014 Aug (NT$)",
+      "importance": 0.014005,
+      "signed_value": 0.014005,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "payment_ratio_latest",
+      "label": "Latest Payment-to-Bill Ratio",
+      "importance": 0.014,
+      "signed_value": 0.014,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_trend_6m",
+      "label": "6-Month Bill Change (Sep - Apr)",
+      "importance": 0.013542,
+      "signed_value": 0.013542,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "net_balance_change",
+      "label": "Net Balance Change (Billed - Paid)",
+      "importance": 0.012245,
+      "signed_value": 0.012245,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt6",
+      "label": "Previous Payment \u2014 Apr (NT$)",
+      "importance": 0.011747,
+      "signed_value": 0.011747,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt4",
+      "label": "Previous Payment \u2014 Jun (NT$)",
+      "importance": 0.011554,
+      "signed_value": 0.011554,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt3",
+      "label": "Bill Statement \u2014 Jul (NT$)",
+      "importance": 0.011269,
+      "signed_value": 0.011269,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt5",
+      "label": "Bill Statement \u2014 May (NT$)",
+      "importance": 0.011116,
+      "signed_value": 0.011116,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt4",
+      "label": "Bill Statement \u2014 Jun (NT$)",
+      "importance": 0.01099,
+      "signed_value": 0.01099,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "pay_amt5",
+      "label": "Previous Payment \u2014 May (NT$)",
+      "importance": 0.009552,
+      "signed_value": 0.009552,
+      "metric": "Gini Importance"
+    },
+    {
+      "feature": "bill_amt6",
+      "label": "Bill Statement \u2014 Apr (NT$)",
+      "importance": 0.009527,
+      "signed_value": 0.009527,
+      "metric": "Gini Importance"
+    }
+  ],
+  "shap_summary": {
+    "method": "SHAP TreeExplainer (mean |SHAP|)",
+    "sample_size": 250,
+    "features": [
+      {
+        "feature": "max_delinquency",
+        "label": "Worst Delay Status (6m)",
+        "mean_abs_impact": 0.043861
+      },
+      {
+        "feature": "severe_delay_count",
+        "label": "Months with Severe Delay (>=2 mo)",
+        "mean_abs_impact": 0.042295
+      },
+      {
+        "feature": "pay_0",
+        "label": "Repayment Status \u2014 Sep (Latest)",
+        "mean_abs_impact": 0.039047
+      },
+      {
+        "feature": "num_delayed_months",
+        "label": "Months with Any Delay (>=1 mo)",
+        "mean_abs_impact": 0.034611
+      },
+      {
+        "feature": "pay_2",
+        "label": "Repayment Status \u2014 Aug",
+        "mean_abs_impact": 0.016574
+      },
+      {
+        "feature": "total_paid_6m",
+        "label": "Total 6-Month Paid Amount",
+        "mean_abs_impact": 0.013163
+      },
+      {
+        "feature": "limit_bal",
+        "label": "Credit Limit (NT$)",
+        "mean_abs_impact": 0.012928
+      },
+      {
+        "feature": "utilization_latest",
+        "label": "Latest Credit Utilization Ratio",
+        "mean_abs_impact": 0.010941
+      },
+      {
+        "feature": "utilization_max",
+        "label": "6-Month Peak Credit Utilization",
+        "mean_abs_impact": 0.010895
+      },
+      {
+        "feature": "pay_3",
+        "label": "Repayment Status \u2014 Jul",
+        "mean_abs_impact": 0.010287
+      },
+      {
+        "feature": "utilization_mean",
+        "label": "6-Month Avg Credit Utilization",
+        "mean_abs_impact": 0.010009
+      },
+      {
+        "feature": "total_bill_6m",
+        "label": "Total 6-Month Billed Amount",
+        "mean_abs_impact": 0.009454
+      },
+      {
+        "feature": "pay_amt1",
+        "label": "Previous Payment \u2014 Sep (NT$)",
+        "mean_abs_impact": 0.008413
+      },
+      {
+        "feature": "payment_ratio_mean",
+        "label": "6-Month Avg Payment-to-Bill Ratio",
+        "mean_abs_impact": 0.007827
+      },
+      {
+        "feature": "pay_4",
+        "label": "Repayment Status \u2014 Jun",
+        "mean_abs_impact": 0.007283
+      },
+      {
+        "feature": "pay_amt2",
+        "label": "Previous Payment \u2014 Aug (NT$)",
+        "mean_abs_impact": 0.007235
+      },
+      {
+        "feature": "bill_amt1",
+        "label": "Bill Statement \u2014 Sep (NT$)",
+        "mean_abs_impact": 0.006447
+      },
+      {
+        "feature": "pay_amt3",
+        "label": "Previous Payment \u2014 Jul (NT$)",
+        "mean_abs_impact": 0.006262
+      },
+      {
+        "feature": "pay_amt6",
+        "label": "Previous Payment \u2014 Apr (NT$)",
+        "mean_abs_impact": 0.005431
+      },
+      {
+        "feature": "bill_trend_6m",
+        "label": "6-Month Bill Change (Sep - Apr)",
+        "mean_abs_impact": 0.004562
+      },
+      {
+        "feature": "pay_5",
+        "label": "Repayment Status \u2014 May",
+        "mean_abs_impact": 0.004513
+      },
+      {
+        "feature": "payment_ratio_latest",
+        "label": "Latest Payment-to-Bill Ratio",
+        "mean_abs_impact": 0.004332
+      },
+      {
+        "feature": "pay_amt4",
+        "label": "Previous Payment \u2014 Jun (NT$)",
+        "mean_abs_impact": 0.00417
+      },
+      {
+        "feature": "pay_6",
+        "label": "Repayment Status \u2014 Apr",
+        "mean_abs_impact": 0.004104
+      },
+      {
+        "feature": "bill_amt5",
+        "label": "Bill Statement \u2014 May (NT$)",
+        "mean_abs_impact": 0.003706
+      },
+      {
+        "feature": "bill_amt2",
+        "label": "Bill Statement \u2014 Aug (NT$)",
+        "mean_abs_impact": 0.003272
+      },
+      {
+        "feature": "pay_amt5",
+        "label": "Previous Payment \u2014 May (NT$)",
+        "mean_abs_impact": 0.003104
+      },
+      {
+        "feature": "net_balance_change",
+        "label": "Net Balance Change (Billed - Paid)",
+        "mean_abs_impact": 0.002958
+      },
+      {
+        "feature": "bill_amt4",
+        "label": "Bill Statement \u2014 Jun (NT$)",
+        "mean_abs_impact": 0.002855
+      },
+      {
+        "feature": "bill_amt3",
+        "label": "Bill Statement \u2014 Jul (NT$)",
+        "mean_abs_impact": 0.002632
+      },
+      {
+        "feature": "bill_amt6",
+        "label": "Bill Statement \u2014 Apr (NT$)",
+        "mean_abs_impact": 0.00133
+      }
+    ]
+  }
+}

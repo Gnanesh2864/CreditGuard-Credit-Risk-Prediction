@@ -1,0 +1,159 @@
+{
+  "threshold_evaluated": 0.55,
+  "min_group_size_warning": 50,
+  "groups": {
+    "sex": [
+      {
+        "group": "Male (code 1)",
+        "sample_count": 2402,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2336,
+        "predicted_high_risk_rate": 0.2619,
+        "recall": 0.5668,
+        "false_positive_rate": 0.1689,
+        "false_negative_rate": 0.4332
+      },
+      {
+        "group": "Female (code 2)",
+        "sample_count": 3598,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2129,
+        "predicted_high_risk_rate": 0.2371,
+        "recall": 0.5796,
+        "false_positive_rate": 0.1444,
+        "false_negative_rate": 0.4204
+      }
+    ],
+    "education": [
+      {
+        "group": "Graduate School",
+        "sample_count": 2130,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.1901,
+        "predicted_high_risk_rate": 0.1972,
+        "recall": 0.5383,
+        "false_positive_rate": 0.1171,
+        "false_negative_rate": 0.4617
+      },
+      {
+        "group": "University",
+        "sample_count": 2774,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2365,
+        "predicted_high_risk_rate": 0.2772,
+        "recall": 0.6067,
+        "false_positive_rate": 0.1752,
+        "false_negative_rate": 0.3933
+      },
+      {
+        "group": "High School",
+        "sample_count": 1014,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2574,
+        "predicted_high_risk_rate": 0.2811,
+        "recall": 0.5556,
+        "false_positive_rate": 0.1859,
+        "false_negative_rate": 0.4444
+      },
+      {
+        "group": "Others",
+        "sample_count": 82,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.061,
+        "predicted_high_risk_rate": 0.0976,
+        "recall": 0.2,
+        "false_positive_rate": 0.0909,
+        "false_negative_rate": 0.8
+      }
+    ],
+    "marriage": [
+      {
+        "group": "Married",
+        "sample_count": 2767,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2414,
+        "predicted_high_risk_rate": 0.2508,
+        "recall": 0.5674,
+        "false_positive_rate": 0.1501,
+        "false_negative_rate": 0.4326
+      },
+      {
+        "group": "Single",
+        "sample_count": 3158,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2049,
+        "predicted_high_risk_rate": 0.2445,
+        "recall": 0.5858,
+        "false_positive_rate": 0.1565,
+        "false_negative_rate": 0.4142
+      },
+      {
+        "group": "Others",
+        "sample_count": 75,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.16,
+        "predicted_high_risk_rate": 0.2133,
+        "recall": 0.3333,
+        "false_positive_rate": 0.1905,
+        "false_negative_rate": 0.6667
+      }
+    ],
+    "age_group": [
+      {
+        "group": "30-39",
+        "sample_count": 2198,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2061,
+        "predicted_high_risk_rate": 0.2261,
+        "recall": 0.5607,
+        "false_positive_rate": 0.1393,
+        "false_negative_rate": 0.4393
+      },
+      {
+        "group": "40-49",
+        "sample_count": 1341,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2327,
+        "predicted_high_risk_rate": 0.2446,
+        "recall": 0.5545,
+        "false_positive_rate": 0.1506,
+        "false_negative_rate": 0.4455
+      },
+      {
+        "group": "50-59",
+        "sample_count": 473,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2368,
+        "predicted_high_risk_rate": 0.2558,
+        "recall": 0.5625,
+        "false_positive_rate": 0.1607,
+        "false_negative_rate": 0.4375
+      },
+      {
+        "group": "60+",
+        "sample_count": 76,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.3026,
+        "predicted_high_risk_rate": 0.2632,
+        "recall": 0.5217,
+        "false_positive_rate": 0.1509,
+        "false_negative_rate": 0.4783
+      },
+      {
+        "group": "<=29",
+        "sample_count": 1912,
+        "small_sample_warning": false,
+        "actual_default_rate": 0.2233,
+        "predicted_high_risk_rate": 0.2699,
+        "recall": 0.6089,
+        "false_positive_rate": 0.1724,
+        "false_negative_rate": 0.3911
+      }
+    ]
+  },
+  "notes": [
+    "Demographic attributes (sex, education, marriage, age) were EXCLUDED from model training.",
+    "Excluding sensitive attributes does NOT guarantee fairness because financial features can act as proxies.",
+    "Groups with fewer than 50 samples are flagged as statistically unstable."
+  ]
+}

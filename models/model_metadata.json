@@ -1,0 +1,120 @@
+{
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-19T07:10:43.956539+00:00",
+  "random_seed": 42,
+  "dataset_name": "UCI Default of Credit Card Clients",
+  "dataset_rows": 30000,
+  "split_sizes": {
+    "train": 19200,
+    "validation": 4800,
+    "test": 6000
+  },
+  "raw_features": [
+    "limit_bal",
+    "pay_0",
+    "pay_2",
+    "pay_3",
+    "pay_4",
+    "pay_5",
+    "pay_6",
+    "bill_amt1",
+    "bill_amt2",
+    "bill_amt3",
+    "bill_amt4",
+    "bill_amt5",
+    "bill_amt6",
+    "pay_amt1",
+    "pay_amt2",
+    "pay_amt3",
+    "pay_amt4",
+    "pay_amt5",
+    "pay_amt6"
+  ],
+  "all_model_features": [
+    "limit_bal",
+    "pay_0",
+    "pay_2",
+    "pay_3",
+    "pay_4",
+    "pay_5",
+    "pay_6",
+    "bill_amt1",
+    "bill_amt2",
+    "bill_amt3",
+    "bill_amt4",
+    "bill_amt5",
+    "bill_amt6",
+    "pay_amt1",
+    "pay_amt2",
+    "pay_amt3",
+    "pay_amt4",
+    "pay_amt5",
+    "pay_amt6",
+    "utilization_latest",
+    "utilization_mean",
+    "utilization_max",
+    "payment_ratio_latest",
+    "payment_ratio_mean",
+    "total_bill_6m",
+    "total_paid_6m",
+    "bill_trend_6m",
+    "max_delinquency",
+    "num_delayed_months",
+    "severe_delay_count",
+    "net_balance_change"
+  ],
+  "excluded_demographic_columns": [
+    "sex",
+    "education",
+    "marriage",
+    "age"
+  ],
+  "selected_model_name": "Random Forest",
+  "selection_rationale": "Random Forest was selected based on validation-set balanced performance (ROC-AUC=0.7818, PR-AUC=0.5508, F1=0.5422, Brier=0.1750) rather than accuracy alone. Accuracy can be misleading on imbalanced credit default data.",
+  "decision_threshold": 0.55,
+  "risk_thresholds": {
+    "low_risk_max": 0.4,
+    "high_risk_min": 0.55,
+    "method": "high_risk_min (0.55) maximizes validation F1-score for the default class. low_risk_max (0.40) is chosen from validation probabilities so the Low Risk segment captures lower observed default prevalence while preserving a meaningful Medium Risk review band.",
+    "disclaimer": "These are educational demonstration thresholds, NOT official banking underwriting standards."
+  },
+  "hyperparameters": {
+    "Logistic Regression": {
+      "C": 0.2,
+      "class_weight": "balanced",
+      "max_iter": 1000
+    },
+    "Random Forest": {
+      "n_estimators": 200,
+      "max_depth": 8,
+      "min_samples_leaf": 15,
+      "class_weight": "balanced_subsample"
+    }
+  },
+  "cv_results": {
+    "Logistic Regression": {
+      "0.05": {
+        "mean_roc_auc": 0.7688,
+        "std_roc_auc": 0.0082
+      },
+      "0.2": {
+        "mean_roc_auc": 0.7689,
+        "std_roc_auc": 0.0082
+      },
+      "1.0": {
+        "mean_roc_auc": 0.7689,
+        "std_roc_auc": 0.0081
+      }
+    },
+    "Random Forest": {
+      "depth=8,leaf=15": {
+        "mean_roc_auc": 0.7862,
+        "std_roc_auc": 0.0074
+      },
+      "depth=12,leaf=10": {
+        "mean_roc_auc": 0.7837,
+        "std_roc_auc": 0.0079
+      }
+    }
+  }
+}

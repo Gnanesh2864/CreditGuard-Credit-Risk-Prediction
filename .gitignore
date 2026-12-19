@@ -1,0 +1,47 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Testing & notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+.streamlit/secrets.toml
+
+# Local runtime & SQLite prediction-history databases
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.pids/
+
+# Downloaded raw/processed datasets (reproducible via scripts/download_dataset.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Note: Trained model artifacts in models/*.joblib (~11.6 MB total) ARE intentionally
+# tracked so the Streamlit app runs immediately after cloning without retraining.
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Local packaging archives
+*.zip

@@ -1,0 +1,95 @@
+{
+  "dataset_name": "UCI Default of Credit Card Clients",
+  "dataset_id": 350,
+  "source_url": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+  "license": "CC BY 4.0",
+  "citation": "Yeh, I. C., & Lien, C. H. (2009). The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients. Expert Systems with Applications, 36(2), 2473-2480.",
+  "primary_dataset_fallback_reason": "Primary dataset 'Give Me Some Credit' (Kaggle) requires Kaggle API credentials, which were not configured in this environment. Per instructions, the documented public fallback dataset (UCI Default of Credit Card Clients) was downloaded and used.",
+  "raw_rows": 30000,
+  "raw_columns": 25,
+  "cleaned_rows": 30000,
+  "cleaned_columns": 27,
+  "missing_values_before": {},
+  "total_missing_before": 0,
+  "total_missing_after": 0,
+  "duplicate_ids_removed": 0,
+  "duplicate_feature_target_rows_documented": 35,
+  "education_undocumented_codes_mapped": 345,
+  "marriage_undocumented_codes_mapped": 54,
+  "invalid_target_rows_removed": 0,
+  "non_positive_limit_rows_removed": 0,
+  "rows_with_negative_bill_amounts": 1930,
+  "target_distribution": {
+    "non_default_0": 23364,
+    "default_1": 6636,
+    "default_rate": 0.2212,
+    "default_rate_pct": 22.12,
+    "non_default_pct": 77.88,
+    "imbalance_ratio": 3.521
+  },
+  "outliers_iqr": {
+    "limit_bal": {
+      "q1": 50000.0,
+      "q3": 240000.0,
+      "iqr": 190000.0,
+      "lower_fence": -235000.0,
+      "upper_fence": 525000.0,
+      "outlier_count": 167,
+      "outlier_pct": 0.56
+    },
+    "bill_amt1": {
+      "q1": 3558.75,
+      "q3": 67091.0,
+      "iqr": 63532.25,
+      "lower_fence": -91739.62,
+      "upper_fence": 162389.38,
+      "outlier_count": 2400,
+      "outlier_pct": 8.0
+    },
+    "pay_amt1": {
+      "q1": 1000.0,
+      "q3": 5006.0,
+      "iqr": 4006.0,
+      "lower_fence": -5009.0,
+      "upper_fence": 11015.0,
+      "outlier_count": 2745,
+      "outlier_pct": 9.15
+    },
+    "age": {
+      "q1": 28.0,
+      "q3": 41.0,
+      "iqr": 13.0,
+      "lower_fence": 8.5,
+      "upper_fence": 60.5,
+      "outlier_count": 272,
+      "outlier_pct": 0.91
+    }
+  },
+  "raw_financial_features_used": [
+    "limit_bal",
+    "pay_0",
+    "pay_2",
+    "pay_3",
+    "pay_4",
+    "pay_5",
+    "pay_6",
+    "bill_amt1",
+    "bill_amt2",
+    "bill_amt3",
+    "bill_amt4",
+    "bill_amt5",
+    "bill_amt6",
+    "pay_amt1",
+    "pay_amt2",
+    "pay_amt3",
+    "pay_amt4",
+    "pay_amt5",
+    "pay_amt6"
+  ],
+  "demographic_columns_excluded_from_model": [
+    "sex",
+    "education",
+    "marriage",
+    "age"
+  ]
+}
